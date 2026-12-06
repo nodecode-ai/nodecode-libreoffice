@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:lo="http://libreoffice.org/extensions/description/2011"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+  <identifier value="ai.nodecode.libreoffice"/>
+  <version value="0.1.0"/>
+  <display-name>
+    <name lang="en">Nodecode Cyber v1 for LibreOffice</name>
+  </display-name>
+  <publisher>
+    <name lang="en" xlink:href="https://nodecode.ai/cyber">Foresight Labs</name>
+  </publisher>
+  <icon>
+    <default xlink:href="assets/nodecode.png"/>
+  </icon>
+  <extension-description>
+    <src lang="en" xlink:href="pkg-desc/pkg-description.en"/>
+  </extension-description>
+  <registration>
+    <simple-license accept-by="user" default-license-id="ID0" suppress-on-update="true" suppress-if-required="true">
+      <license-text xlink:href="registration/license.txt" lang="en" license-id="ID0"/>
+    </simple-license>
+  </registration>
+  <dependencies>
+    <lo:LibreOffice-minimal-version value="7.0" d:name="LibreOffice 7.0"/>
+  </dependencies>
+</description>
